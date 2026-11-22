@@ -1,0 +1,21 @@
+/target
+Cargo.lock is committed on purpose (binary crate).
+
+# local models, weights, benchmarks
+models/
+checkpoints/
+bench/out/
+*.gguf
+*.safetensors
+*.exl3
+*.log
+
+# editor / os
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# agent-art
+.agent-art.json
